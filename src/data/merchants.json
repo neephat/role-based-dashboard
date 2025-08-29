@@ -1,0 +1,62 @@
+[
+  {
+    "id": 101,
+    "storeName": "Fresh Mart",
+    "owner": "Marty Merchant",
+    "status": "active"
+  },
+  {
+    "id": 102,
+    "storeName": "Daily Needs",
+    "owner": "Sarah Johnson",
+    "status": "active"
+  },
+  {
+    "id": 103,
+    "storeName": "Green Basket",
+    "owner": "Omar Ali",
+    "status": "inactive"
+  },
+  {
+    "id": 104,
+    "storeName": "Urban Foods",
+    "owner": "Lina Chen",
+    "status": "active"
+  },
+  {
+    "id": 105,
+    "storeName": "Quick Stop",
+    "owner": "David Brown",
+    "status": "active"
+  },
+  {
+    "id": 106,
+    "storeName": "Organic Hub",
+    "owner": "Fatima Noor",
+    "status": "inactive"
+  },
+  {
+    "id": 107,
+    "storeName": "Budget Mart",
+    "owner": "James Wilson",
+    "status": "active"
+  },
+  {
+    "id": 108,
+    "storeName": "Family Choice",
+    "owner": "Sophia Davis",
+    "status": "active"
+  },
+  {
+    "id": 109,
+    "storeName": "Corner Point",
+    "owner": "Mohammed Hassan",
+    "status": "inactive"
+  },
+  {
+    "id": 110,
+    "storeName": "Happy Harvest",
+    "owner": "Emily Carter",
+    "status": "active"
+  }
+]

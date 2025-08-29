@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Mina Member",
+    "points": 1240,
+    "tier": "Gold"
+  },
+  {
+    "id": 2,
+    "name": "Arif Ahmed",
+    "points": 540,
+    "tier": "Silver"
+  },
+  {
+    "id": 3,
+    "name": "Sara Khan",
+    "points": 2200,
+    "tier": "Platinum"
+  },
+  {
+    "id": 4,
+    "name": "John Smith",
+    "points": 300,
+    "tier": "Bronze"
+  },
+  {
+    "id": 5,
+    "name": "Lina Rahman",
+    "points": 1570,
+    "tier": "Gold"
+  },
+  {
+    "id": 6,
+    "name": "David Lee",
+    "points": 1980,
+    "tier": "Gold"
+  },
+  {
+    "id": 7,
+    "name": "Ayesha Noor",
+    "points": 2750,
+    "tier": "Platinum"
+  },
+  {
+    "id": 8,
+    "name": "Michael Brown",
+    "points": 860,
+    "tier": "Silver"
+  },
+  {
+    "id": 9,
+    "name": "Sophia Davis",
+    "points": 412,
+    "tier": "Bronze"
+  },
+  {
+    "id": 10,
+    "name": "Omar Hassan",
+    "points": 1345,
+    "tier": "Gold"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "type": "Approval Request",
+    "message": "Purchase #5001 waiting approval"
+  },
+  {
+    "id": 2,
+    "type": "Approval Request",
+    "message": "Leave request from John Doe pending approval"
+  },
+  {
+    "id": 3,
+    "type": "Approval Request",
+    "message": "Expense report #302 requires approval"
+  },
+  {
+    "id": 4,
+    "type": "Approval Request",
+    "message": "Vendor contract #A124 awaiting approval"
+  },
+  {
+    "id": 5,
+    "type": "Approval Request",
+    "message": "Purchase order #7843 waiting approval"
+  },
+  {
+    "id": 6,
+    "type": "Approval Request",
+    "message": "Budget allocation request pending approval"
+  },
+  {
+    "id": 7,
+    "type": "Approval Request",
+    "message": "Travel request from Sarah Lee awaiting approval"
+  },
+  {
+    "id": 8,
+    "type": "Approval Request",
+    "message": "Overtime request for employee #112 approved pending final sign-off"
+  },
+  {
+    "id": 9,
+    "type": "Approval Request",
+    "message": "New hire requisition form needs approval"
+  },
+  {
+    "id": 10,
+    "type": "Approval Request",
+    "message": "System access request for user 'david.brown' pending approval"
+  }
+]

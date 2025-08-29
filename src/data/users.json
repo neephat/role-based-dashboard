@@ -1,0 +1,25 @@
+[
+  {
+    "id": 1,
+    "name": "Neephat Benazir",
+    "email": "neephat@mail.com",
+    "role": "admin",
+    "password": 123456
+  },
+  {
+    "id": 2,
+    "name": "Tania Tanu",
+    "email": "tanu@shop.com",
+    "role": "merchant",
+    "storeName": "Fresh Mart",
+    "password": 12345
+  },
+  {
+    "id": 3,
+    "name": "Bereen Benazir",
+    "email": "bereen@corp.com",
+    "role": "member",
+    "points": 1240,
+    "password": 123456
+  }
+]
